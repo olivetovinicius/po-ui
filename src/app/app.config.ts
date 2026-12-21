@@ -1,5 +1,8 @@
 import { provideRouter } from '@angular/router';
 import { routes } from './app.routes';
+import { ProtheusLibCoreModule } from '@totvs/protheus-lib-core';
+import { SharedModule } from './shared/shared-module';
+
 import { provideClientHydration } from '@angular/platform-browser';
 
 import {
@@ -16,7 +19,7 @@ export const appConfig: ApplicationConfig = {
   providers: [
     provideBrowserGlobalErrorListeners(),
     provideRouter(routes),
-    importProvidersFrom([PoHttpRequestModule]),
+    importProvidersFrom([PoHttpRequestModule, ProtheusLibCoreModule, SharedModule]),
     provideZoneChangeDetection({ eventCoalescing: true }),
     provideHttpClient(withInterceptorsFromDi()),
   ],
