@@ -1,12 +1,18 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { CommonModule } from '@angular/common';
+import { Component } from '@angular/core';
+
+import { PoMenuItem, PoMenuModule, PoPageModule, PoToolbarModule } from '@po-ui/ng-components';
 
 @Component({
-  imports: [RouterOutlet],
   selector: 'app-root',
-  styleUrl: './app.css',
+  imports: [CommonModule, PoToolbarModule, PoMenuModule, PoPageModule],
   templateUrl: './app.html',
+  styleUrls: ['./app.css'],
 })
 export class App {
-  protected readonly title = signal('po-ui');
+  readonly menus: Array<PoMenuItem> = [{ label: 'Home', action: this.onClick.bind(this) }];
+
+  private onClick() {
+    alert('Clicked in menu item');
+  }
 }
