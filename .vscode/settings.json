@@ -1,3 +1,10 @@
 {
-    "angular.enable-strict-mode-prompt": false
+    "angular.enable-strict-mode-prompt": false,
+    "totvsLanguageServer.welcomePage": false,
+    "totvsLanguageServer.editor.linter.includes": "D:/TOTVS/Protheus12_1.2510/protheus/include",
+    "totvsLanguageServer.folder.extensionsAllowed": [
+        ".PRW",
+        ".PRX",
+        ".APP"
+    ]
 }

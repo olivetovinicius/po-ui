@@ -5,7 +5,7 @@ import { PoTableColumn, PoTableColumnLabel } from '@po-ui/ng-components'
 import { Observable } from 'rxjs'
 import { Fornecedores } from '../interfaces/fornecedores';
 
-const API = 'http://10.108.0.143:8084/html-protheus/rest/po-ui/v1/fornecedor'
+const API = '/po-ui/v1/fornecedor'
 const headers = new HttpHeaders()
   .append('Cache-Control', 'no-cache')
   .append('Pragma', 'no-cache')

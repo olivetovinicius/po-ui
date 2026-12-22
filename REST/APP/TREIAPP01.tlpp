@@ -1,0 +1,12 @@
+#INCLUDE 'TOTVS.CH' 
+
+/*/ {Protheus.doc} TREIAPP01
+    App Treinamento PO UI
+    @type Function
+    @author oliveto.domenico@totvs.com.br
+    @since 22/12/2026
+/*/
+
+User Function TREIAPP01()
+    FwCallApp('po-ui')
+Return
