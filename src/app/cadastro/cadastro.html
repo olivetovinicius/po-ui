@@ -1,0 +1,37 @@
+<po-page-dynamic-search 
+    p-title="Fornecedores"
+    [p-actions]="pageActions"
+    [p-filters]="filters"
+    [p-literals]="literals"
+    [p-quick-search-width]="quickSeachWidth"
+    [p-concat-filters]="true"
+    [p-hide-close-disclaimers]="hideCloseDisclaimers"
+    (p-change-disclaimers)="onChangeDisclaimers($event)"
+    (p-quick-search)="onQuickSearch($event)"
+    (p-advanced-search)="onAdvancedSearch($event)"
+    (p-keep-filters)="true"
+    [p-load]="onLoadFields.bind(this)"
+    [p-hide-remove-all-disclaimer]="true"
+>
+    <po-tag [p-value]="textoQuantidadeTotal"></po-tag>
+    <po-table
+        [p-actions]="tableActions"
+        [p-sort]="true"
+        [p-striped]="true"
+        [p-columns]="fornecedorColumns"
+        [p-items]="fornecedores.items"
+        [p-loading]="isLoading"
+        [p-show-more-disabled]="!hasNextPage"
+        (p-show-more)="showMore()"
+        [p-loading-show-more]="isLoading"
+        [p-literals]="tableliterals"
+        [p-height]=540
+    >
+    </po-table>
+</po-page-dynamic-search>
+
+<!-- <po-modal [p-title]="tituloModel" [p-primary-action]="confirm" [p-secondary-action]="close">
+    <po-dynamic-form 
+        #dynamicForm [p-fields]="fields" [p-value]="formFields"
+    ></po-dynamic-form>
+</po-modal> -->
